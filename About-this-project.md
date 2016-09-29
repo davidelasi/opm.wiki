@@ -1,0 +1,1 @@
+This palette contains OPM (Object Process Methodology) elements to be used with yEd: a free and cross-platform graph editor. It was was created by Davide Lasi, Aditya Yodha, Rodrigo Diez, and Puay Siang Tan as part of the EM.411 MIT 2016 course.
